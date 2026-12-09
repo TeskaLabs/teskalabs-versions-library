@@ -20,7 +20,7 @@ versions:
   lmio-collector: v26.40.01
   lmio-collector-slim: v26.40.01
   lmio-collector-system: v26.40.01
-  lmio-receiver: v26.40
+  lmio-receiver: v26.40.01
   lmio-ededup: v26.37
 
   lmio-parsec: v26.33.03
