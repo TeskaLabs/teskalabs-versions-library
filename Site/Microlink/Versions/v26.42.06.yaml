@@ -13,7 +13,7 @@ versions:
   library lmio-ai-library: v26.42.18
 
   # Backend microservice
-  lmio-microlink: v26.42.06
+  lmio-microlink: v26.42.07
 
   # WebUI microfrontend
   webapp lmio_microlink_webui: v26.42.12
