@@ -26,5 +26,4 @@ versions:
   webapp asab_library_webui: v26.13.10
   webapp asab_maestro_webui: v26.13.10
   webapp seacat_admin_webui: v26.13.10
-  webapp seacat_account_webui: v26.13.
-  
+  webapp seacat_account_webui: v26.13.10
